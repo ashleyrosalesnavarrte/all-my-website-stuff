@@ -1,0 +1,27 @@
+.city {
+    color: rgb(0, 94, 236);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* # represents an ID selector in css */
+#london {
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(64, 210, 230);
+}
+#paris {
+     font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(94, 205, 233);
+}
+#tokyo {
+     font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(103, 213, 233);
+}
+
+img {
+  border-radius: 50%;
+  width: 300px;
+  height:275px;
+}
